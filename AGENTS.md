@@ -9,3 +9,9 @@ Priorizar excelência sobre velocidade. Pesquisar referências históricas, anat
 - Corrigir defeitos antes da entrega. Sintaxe válida não equivale a qualidade artística.
 - Publicar na branch principal apenas conteúdo validado. Não apresentar versões experimentais como concluídas.
 - V31: referência aprovada. V32/V33: rejeitadas, não reutilizar.
+
+## Autonomia e continuidade
+- Tratar cada pedido de implementação como um ciclo completo: pesquisar, implementar, testar, inspecionar, corrigir, repetir os testes e publicar somente quando apropriado, no mesmo turno sempre que possível.
+- Resolver falhas intermediárias autonomamente; não pedir uma nova mensagem do usuário para cada etapa ou correção interna.
+- Agrupar decisões reversíveis de implementação e testes. Interromper para solicitar intervenção apenas quando uma permissão, decisão artística essencial ou impedimento real exigir participação do usuário.
+- Registrar estado, decisões, versão estável e limitações no repositório para permitir continuidade entre chats. Entregar um resumo consolidado e honesto, sem prometer trabalho em segundo plano.
