@@ -7,3 +7,10 @@
 - HTML publicado em prévia isolada na main, conferido por comparação integral com a cópia local. SHA-256 local: 316b3b101fbecd9001fccac48378d5d222dca97817de94ed89c90ff5c13fdce1.
 - Sem animações próprias, teste em Android físico ou análise geométrica exata de colisões. Rosto ainda simplificado. Aguardando aprovação artística, não é versão estável.
 - V31 aprovada permanece intocada.
+
+## R03 — revisão após feedback do usuário
+- Removidas as duas malhas dos olhos, mantendo o rosto sem feições desenhadas da V31.
+- Rotação anatômica da pose A e redução radial das mangas, com transformação ponderada junto ao tronco; casaca e cintura estreitadas. Calças voltaram à largura aproximada da base aprovada (98% da largura original, em vez de 84%).
+- Espada com bainha de cerca de 0,94 m, suspensa no quadril esquerdo; punho deslocado à frente e ponta próxima ao tornozelo. Faixa carmesim ajustada.
+- 19.896 vértices, 9.024 triângulos. Chromium: quatro ângulos distintos, zoom funcional, nenhum erro JavaScript; imagens inspecionadas. HTML idêntico nas branches development e main após upload. SHA-256 local: bb8a98d4dd6eed058a89f05ca74fbc92fd31295e841ed54929f105b35eeec7ec.
+- V31 não modificada. Ainda é candidato estático, sem animações nem análise exata de colisões; publicação não significa aprovação artística.
